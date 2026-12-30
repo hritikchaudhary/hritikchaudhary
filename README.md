@@ -1,21 +1,21 @@
-# Hi, I'm Hritik.
+# Hi, I’m Hritik.
 
-**Backend engineer | Java, Spring Boot, Kafka & distributed systems**
+I build backend services for loyalty and rewards at Tesco in Bengaluru. I’m a Software Development Engineer II, previously at NCR. Most of my work is in Java, Spring Boot and Kafka.
 
-I have 5.5+ years of software engineering experience, building and operating production backend services. I'm currently an SDE II at Tesco, previously at NCR. I enjoy the problems that show up when a system has real traffic: asynchronous workflows, API contracts, failure recovery, performance and safe releases.
+[My portfolio](https://hritik.cc/) · [Engineering decisions](https://hritik.cc/engineering) · [Résumé](https://hritik.cc/Hritik-Chaudhary-Resume.pdf)
 
-## What I work on
+## Three questions from my work
 
-- **Backend systems:** Java, Spring Boot, Micronaut, REST APIs, OpenAPI, Kafka, event-driven microservices and data stores.
-- **Production engineering:** Kubernetes, Helm, Azure DevOps, observability, incident investigation, load testing and release reliability.
-- **AI systems:** exploring agent infrastructure, LLM serving, retrieval and AI-assisted workflows, with an emphasis on evaluation and reliable execution.
+- [The producer finished. Did the work?](https://hritik.cc/engineering#kafka) I built a Gatling and Scala load test that followed Kafka events past the last send. The chart lets you compare what was sent, picked up and completed.
+- [What breaks if I rename one field?](https://hritik.cc/engineering#compatibility) I gave a threshold a clearer name while keeping existing clients working. Both names read the same stored value.
+- [Which version got the request?](https://hritik.cc/engineering#routing) A canary can be healthy and receive no traffic. I checked the route with a safe probe, then compared requests reaching each version.
 
-## Open-source contributions
+## Things I build outside work
 
-[WooCommerce Blocks](https://github.com/woocommerce/woocommerce-blocks/pull/9758): merged product-tag modernization and [All Products block markup cleanup](https://github.com/woocommerce/woocommerce-blocks/pull/10032).
+[Karigar](https://hritik.cc/#karigar) turns phone photos into jewellery studio shots. One problem I enjoyed solving was how to recover a render when the connection drops. [Last24 Jobs](https://hritik.cc/#last24) started with a smaller frustration. A job I found today might have opened a week ago.
 
-## Connect
+I’ve also contributed to WooCommerce Blocks. I [migrated the Product Tag block to TypeScript](https://github.com/woocommerce/woocommerce-blocks/pull/9758) and [simplified the All Products markup](https://github.com/woocommerce/woocommerce-blocks/pull/10032).
 
-I'm interested in senior backend, platform and distributed-systems opportunities, including teams building reliable AI infrastructure.
+I’m interested in senior backend roles working on distributed systems. I’m also exploring how to evaluate AI workflows and make them reliable.
 
 [LinkedIn](https://www.linkedin.com/in/hritikchaudhary/) · [Medium](https://hritikchaudhary.medium.com/)
