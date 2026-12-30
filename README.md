@@ -1,8 +1,8 @@
 # Hi, I’m Hritik.
 
-I build backend services for loyalty and rewards at Tesco in Bengaluru. I’m a Software Development Engineer II, previously at NCR. Most of my work is in Java, Spring Boot and Kafka.
+I’m a software engineer and independent builder in Bengaluru. As a Software Development Engineer II at Tesco, I build loyalty services with Java and Kafka. Before Tesco, I worked at NCR.
 
-[My portfolio](https://hritik.cc/) · [Engineering decisions](https://hritik.cc/engineering) · [Résumé](https://hritik.cc/Hritik-Chaudhary-Resume.pdf)
+[My portfolio](https://hritik.cc/) · [Engineering decisions](https://hritik.cc/engineering) · [Engineering blog](https://hritik.cc/blog) · [Résumé](https://hritik.cc/Hritik-Chaudhary-Resume.pdf)
 
 ## Three questions from my work
 
@@ -14,8 +14,8 @@ I build backend services for loyalty and rewards at Tesco in Bengaluru. I’m a 
 
 [Karigar](https://hritik.cc/#karigar) turns phone photos into jewellery studio shots. One problem I enjoyed solving was how to recover a render when the connection drops. [Last24 Jobs](https://hritik.cc/#last24) started with a smaller frustration. A job I found today might have opened a week ago.
 
-I’ve also contributed to WooCommerce Blocks. I [migrated the Product Tag block to TypeScript](https://github.com/woocommerce/woocommerce-blocks/pull/9758) and [simplified the All Products markup](https://github.com/woocommerce/woocommerce-blocks/pull/10032).
+The WooCommerce Blocks team merged 15 of my pull requests. I moved the Product Tag block to TypeScript and simplified the HTML saved by the All Products block. [View all 21 pull requests](https://github.com/woocommerce/woocommerce-blocks/pulls?q=is%3Apr+author%3Ahritikchaudhary).
 
-I’m interested in senior backend roles working on distributed systems. I’m also exploring how to evaluate AI workflows and make them reliable.
+I’m interested in senior software engineering roles where I can work on distributed systems and the products people use. I’m also exploring how to test AI workflows and make them more reliable.
 
 [LinkedIn](https://www.linkedin.com/in/hritikchaudhary/) · [Medium](https://hritikchaudhary.medium.com/)
